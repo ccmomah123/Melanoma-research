@@ -1,0 +1,23 @@
+name: torch-py312
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - notebook
+  - transformers
+  - datasets
+  - pip:
+      - --index-url https://download.pytorch.org/whl/cu130
+      - torch
+      - torchvision
+      - torchaudio
